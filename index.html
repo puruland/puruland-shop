@@ -151,7 +151,7 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
 <div class="cp-r it hl"><div><small class="bx">새 상품</small><br><b>19,800원</b> <small>+ 무료배송</small><br><small>다른 판매자</small></div><span>›</span></div>
 <div class="cp-pill">다른 판매자 눌러서 구매! 👆</div></div></div>
 </template>
-<script src="products.js?v=20261128a"></script>
+<script src="products.js?v=20261204a"></script>
 <script>
 (function(){
   var P = (window.PRODUCTS || []).slice();
@@ -165,7 +165,8 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     {k:'이유식템', bg:'#F1E6FF', img:'img/cat-babyfood.svg', st:'right:12px;bottom:-14px;height:104px;transform:rotate(8deg)'},
     {k:'가성비 놀이템', sub:'1~2만원대', bg:'#FFE9D6', img:'img/cat-play.svg', st:'right:12px;bottom:6px;height:100px', wide:1}
   ];
-  var SUBIMG = {'하이체어템': 'img/cat-highchair.svg'};
+  var SUBIMG = {'하이체어템': 'img/cat-highchair.svg', '방한용품': 'img/sub-winter.svg'};
+  var SUBEMO = {'하이체어템': '🪑 ', '방한용품': '🧤 '};
   var today = new Date(); today.setHours(0,0,0,0);
   function diff(s){ return Math.round((new Date(s + 'T00:00:00') - today) / 864e5); }
   function state(p){
@@ -216,7 +217,7 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     items.sort(function(a, b){ return (state(a) === 'closed') - (state(b) === 'closed'); });
     var subs = [], plain = items.filter(function(p){ if (p.sub && subs.indexOf(p.sub) < 0) subs.push(p.sub); return !p.sub; });
     var html = '<a class="back" href="#">← 전체 카테고리</a><div class="vt">' + esc(k) + '<small>' + items.length + '개</small></div>';
-    if (subs.length) html += '<div class="subs">' + subs.map(function(sb){ return '<a href="javascript:void(0)" onclick="document.getElementById(\'sub-' + esc(sb) + '\').scrollIntoView({behavior:\'smooth\'})">' + esc(SUBIMG[sb] ? '🪑 ' : '') + esc(sb) + ' ›</a>'; }).join('') + '</div>';
+    if (subs.length) html += '<div class="subs">' + subs.map(function(sb){ return '<a href="javascript:void(0)" onclick="document.getElementById(\'sub-' + esc(sb) + '\').scrollIntoView({behavior:\'smooth\'})">' + esc(SUBEMO[sb] || '') + esc(sb) + ' ›</a>'; }).join('') + '</div>';
     if (plain.length || !subs.length) html += '<div class="g">' + (plain.length ? plain.map(card).join('') : '<div class="empty">곧 새 아이템이 찾아와요! 🧸</div>') + '</div>';
     subs.forEach(function(sb){
       var its = items.filter(function(p){ return p.sub === sb; });

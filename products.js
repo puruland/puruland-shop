@@ -275,6 +275,20 @@ window.PRODUCTS = [
     emoji: "🧻"
   },
   {
+    id: "winter-collection",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "방한용품",
+    name: "푸루맘이 고른 겨울 방한용품 모음",
+    mom: "겨울 외출 필수템만 쏙쏙 골라 한 번에 모아뒀어요",
+    tag: "모음",
+    sale: "모음 보러가기 ›",
+    link: "https://influencers.coupang.com/s/puruland",
+    img: "img/sub-winter.svg",
+    emoji: "🧤"
+  },
+  {
     id: "hc-lunell-tray-cover",
     type: "추천템",
     partner: "naver",
