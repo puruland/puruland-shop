@@ -1406,5 +1406,44 @@ window.PRODUCTS = [
     link: "https://slit.to/s/kerre1",
     img: "https://ecimg.cafe24img.com/pg808b54315835040/cheesebb/web/product/big/20261112/96e3d79899daf86bad4e2dbbb85308cb.png",
     emoji: "🧸"
+  },
+  {
+    id: "pimpollo-1",
+    type: "추천템",
+    partner: "brand",
+    category: "아기감성브랜드",
+    bb: "삠뽀요",
+    name: "페페 유아 키즈 플리스 상하복",
+    tag: "45%",
+    sale: "32,900원",
+    link: "https://www.pimpollo.kr/product/%F0%9F%92%A532900-%ED%8E%98%ED%8E%98-%EC%9C%A0%EC%95%84-%ED%82%A4%EC%A6%88-%ED%94%8C%EB%A6%AC%EC%8A%A4-%EC%83%81%ED%95%98%EB%B3%B5/2428/category/81/display/1/",
+    img: "https://ecimg.cafe24img.com/pg1188b10290529021/pimpollomall/web/product/big/20261110/cb95c4beb50b16926158aad3c7c2848e.jpg",
+    emoji: "🧸"
+  },
+  {
+    id: "pimpollo-2",
+    type: "추천템",
+    partner: "brand",
+    category: "아기감성브랜드",
+    bb: "삠뽀요",
+    name: "블루밍 샤 여아 맨투맨 티셔츠",
+    tag: "52%",
+    sale: "16,900원",
+    link: "https://www.pimpollo.kr/product/%EB%B8%94%EB%A3%A8%EB%B0%8D-%EC%83%A4-%EC%97%AC%EC%95%84-%EB%A7%A8%ED%88%AC%EB%A7%A8-%ED%8B%B0%EC%85%94%EC%B8%A0/2146/category/81/display/1/",
+    img: "https://ecimg.cafe24img.com/pg1188b10290529021/pimpollomall/web/product/big/20260813/d74f9116d38a921cf004d557b4aa67f8.jpg",
+    emoji: "🧸"
+  },
+  {
+    id: "pimpollo-3",
+    type: "추천템",
+    partner: "brand",
+    category: "아기감성브랜드",
+    bb: "삠뽀요",
+    name: "쿠잉 유아 키즈 플리스 아노락 상하복",
+    tag: "45%",
+    sale: "32,900원",
+    link: "https://www.pimpollo.kr/product/%F0%9F%92%A532900-%EC%BF%A0%EC%9E%89-%EC%9C%A0%EC%95%84-%ED%82%A4%EC%A6%88-%ED%94%8C%EB%A6%AC%EC%8A%A4-%EC%95%84%EB%85%B8%EB%9D%BD-%EC%83%81%ED%95%98%EB%B3%B5/2402/category/81/display/1/",
+    img: "https://ecimg.cafe24img.com/pg1188b10290529021/pimpollomall/web/product/big/20261104/07d085c83c37ac77c944a335b07bc35f.jpg",
+    emoji: "🧸"
   }
 ];
