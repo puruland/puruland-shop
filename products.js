@@ -1305,10 +1305,10 @@ window.PRODUCTS = [
     partner: "brand",
     category: "아기감성브랜드",
     bb: "프레젠트프로젝트",
-    name: "스퀘어 드럼 보냉백 부케 리본",
-    sale: "72,000원",
-    link: "https://present-project.love/shop/?idx=1608",
-    img: "https://cdn-optimized.imweb.me/upload/S2017082759a2a390b3a41/8fcd4ddf09485.jpg?w=750",
+    name: "기저귀가방 (L) 부케 리본",
+    sale: "149,000원",
+    link: "https://present-project.love/shop/?idx=1524",
+    img: "https://cdn-optimized.imweb.me/upload/S2017082759a2a390b3a41/e1b02baa2a7a7.jpg?w=750",
     emoji: "🧸"
   },
   {
@@ -1317,10 +1317,10 @@ window.PRODUCTS = [
     partner: "brand",
     category: "아기감성브랜드",
     bb: "프레젠트프로젝트",
-    name: "스퀘어 드럼 보냉백 리본 베이지",
+    name: "스퀘어 드럼 보냉백 파티베어 블랙",
     sale: "72,000원",
-    link: "https://present-project.love/shop/?idx=1609",
-    img: "https://cdn-optimized.imweb.me/upload/S2017082759a2a390b3a41/05a84ea6736a0.jpg?w=750",
+    link: "https://present-project.love/shop/?idx=1606",
+    img: "https://cdn-optimized.imweb.me/upload/S2017082759a2a390b3a41/bfe338a1e318e.jpg?w=750",
     emoji: "🧸"
   },
   {
@@ -1329,10 +1329,10 @@ window.PRODUCTS = [
     partner: "brand",
     category: "아기감성브랜드",
     bb: "프레젠트프로젝트",
-    name: "스퀘어 드럼 보냉백 리본 그레이",
+    name: "스퀘어 드럼 보냉백 리본 베이지",
     sale: "72,000원",
-    link: "https://present-project.love/shop/?idx=1612",
-    img: "https://cdn-optimized.imweb.me/upload/S2017082759a2a390b3a41/aee3ac47e4782.jpg?w=750",
+    link: "https://present-project.love/shop/?idx=1609",
+    img: "https://cdn-optimized.imweb.me/upload/S2017082759a2a390b3a41/05a84ea6736a0.jpg?w=750",
     emoji: "🧸"
   },
   {
