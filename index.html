@@ -64,6 +64,17 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
 .hero .hcp{display:inline-block;margin-top:6px;background:#FFF1A8;border-radius:8px;padding:3px 9px;font-size:13px}
 .hero ul{list-style:none;padding:0;margin:12px 0 0;font-size:14px;line-height:1.7}.hero li:before{content:"✔ ";color:#1E8E3E}
 .hero .go{display:block;margin-top:14px;text-align:center;background:#ff6f9c;color:#fff;font-size:17px;padding:12px;border-radius:14px;border:2px solid var(--ink)}
+.bbn{display:block;margin:0 0 22px;padding:16px;background:linear-gradient(135deg,#FFE3EC,#FFF4C2);border:2.5px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);text-decoration:none;color:var(--ink)}
+.bbn .t{font-size:21px}.bbn .s{font-size:13px;color:#6a5a48;margin:4px 0 10px;line-height:1.5}.bbn .go2{display:inline-block;background:var(--ink);color:#fff;border-radius:99px;padding:5px 14px;font-size:14px}
+.bidx{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.bidx a{font-size:12px;color:var(--ink);text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:3px 9px}
+.bsec{margin:26px 0 0;scroll-margin-top:12px}.bsec .bh{display:flex;align-items:baseline;gap:8px}.bsec .no{font-size:13px;background:#FFE14D;border:2px solid var(--ink);border-radius:99px;padding:0 8px}.bsec .bn{font-size:21px}
+.bsec .bd{font-size:14px;color:#6a5a48;margin:4px 0 10px;line-height:1.5}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mc{display:block;background:#fff;border:2px solid var(--ink);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.mc img,.mc .me{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#f4efe6}.mc .me{display:flex;align-items:center;justify-content:center;font-size:30px}
+.mc .mt{padding:6px 7px 8px}.mc .mn{font-size:12px;line-height:1.35;height:2.7em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.mc .mp{font-size:14px;margin-top:3px}.mc .mp em{font-style:normal;color:#ff3b5c;font-size:12px;margin-right:3px}
+.bsoon{grid-column:1/-1;text-align:center;font-size:13px;color:#9a8a76;background:#fff;border:2px dashed #d9c9b0;border-radius:12px;padding:14px}
 .subs{display:flex;gap:6px;flex-wrap:wrap;margin:-4px 0 14px}.subs a{font-size:13px;color:var(--ink);text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:4px 11px}
 .sh{display:flex;align-items:center;gap:8px;font-size:19px;margin:26px 0 12px;scroll-margin-top:12px}.sh img{height:34px}
 .c{background:#fff;border-radius:14px;padding:12px 10px 10px;box-shadow:0 3px 10px #00000014;display:flex;flex-direction:column;align-items:center;text-align:center;color:inherit;text-decoration:none;scroll-margin-top:20px}
@@ -160,7 +171,8 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
 <div class="cp-r it hl"><div><small class="bx">새 상품</small><br><b>19,800원</b> <small>+ 무료배송</small><br><small>다른 판매자</small></div><span>›</span></div>
 <div class="cp-pill">다른 판매자 눌러서 구매! 👆</div></div></div>
 </template>
-<script src="products.js?v=20261204c"></script>
+<script src="products.js?v=20261204d"></script>
+<script src="brands.js?v=20261204d"></script>
 <script>
 (function(){
   var P = (window.PRODUCTS || []).slice();
@@ -239,6 +251,7 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     var subs = [], plain = items.filter(function(p){ if (p.sub && subs.indexOf(p.sub) < 0) subs.push(p.sub); return !p.sub; });
     var html = '<a class="back" href="#">← 전체 카테고리</a><div class="vt">' + esc(k) + '<small>' + items.length + '개</small></div>';
     html += heroes.map(heroCard).join('');
+    if (k === '패션템' && (window.BRANDS || []).length) html += '<a class="bbn" href="#b"><div class="t">🧸 아기감성 ' + BRANDS.length + '개 브랜드</div><div class="s">' + BRANDS.map(function(b){ return esc(b.name); }).join(' · ') + '</div><span class="go2">브랜드별 대표템 보러가기 ›</span></a>';
     if (subs.length) html += '<div class="subs">' + subs.map(function(sb){ return '<a href="javascript:void(0)" onclick="document.getElementById(\'sub-' + esc(sb) + '\').scrollIntoView({behavior:\'smooth\'})">' + esc(SUBEMO[sb] || '') + esc(sb) + ' ›</a>'; }).join('') + '</div>';
     if (plain.length || !subs.length) html += '<div class="g">' + (plain.length ? plain.map(card).join('') : '<div class="empty">곧 새 아이템이 찾아와요! 🧸</div>') + '</div>';
     subs.forEach(function(sb){
@@ -252,6 +265,25 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
       if (el) setTimeout(function(){ el.scrollIntoView({behavior: 'smooth', block: 'center'}); el.classList.add('hit'); }, 200);
     } else window.scrollTo(0, 0);
   }
+  function miniCard(p){
+    return '<a class="mc" id="' + esc(p.id) + '" href="' + esc(p.link) + '" target="_blank" rel="noopener">' +
+      (p.img ? '<img src="' + esc(p.img) + '" alt="" loading="lazy">' : '<div class="me">' + esc(p.emoji || '👕') + '</div>') +
+      '<div class="mt"><div class="mn">' + esc(p.name) + '</div><div class="mp">' + (p.tag ? '<em>' + esc(p.tag) + '</em>' : '') + esc(p.sale || '보러가기 ›') + '</div></div></a>';
+  }
+  function showBrands(focus){
+    var B = window.BRANDS || [];
+    var html = '<a class="back" href="#c=패션템">← 패션템</a><div class="vt">아기감성 ' + B.length + '개 브랜드</div>';
+    html += '<div class="bidx">' + B.map(function(b, i){ return '<a href="javascript:void(0)" onclick="document.getElementById(\'bb-' + i + '\').scrollIntoView({behavior:\'smooth\'})">' + esc(b.name) + '</a>'; }).join('') + '</div>';
+    B.forEach(function(b, i){
+      var its = P.filter(function(p){ return p.bb === b.name; });
+      html += '<div class="bsec" id="bb-' + i + '"><div class="bh"><span class="no">' + (i + 1) + '</span><span class="bn">' + esc(b.name) + '</span></div><div class="bd">' + esc(b.desc) + '</div>' +
+        '<div class="g3">' + (its.length ? its.map(miniCard).join('') : '<div class="bsoon">대표템을 고르는 중이에요 🧸</div>') + '</div></div>';
+    });
+    view.innerHTML = html;
+    home.hidden = true; view.hidden = false;
+    if (focus){ var el = document.getElementById(focus); if (el) setTimeout(function(){ el.scrollIntoView({behavior: 'smooth', block: 'center'}); }, 200); }
+    else window.scrollTo(0, 0);
+  }
   function showGuide(p){
     var buy = '<a class="buy" href="' + esc(p.link) + '" target="_blank" rel="noopener">🛒 창의력 책 UP 구매하러 가기 ›</a>';
     view.innerHTML = '<a class="back" href="#c=' + encodeURIComponent(cat0(p)) + '">← ' + esc(cat0(p)) + '</a>' +
@@ -263,8 +295,10 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     var h = decodeURIComponent(location.hash.slice(1));
     if (h === 'c=하이체어'){ showCat('일상템'); var e = document.getElementById('sub-하이체어템'); if (e) setTimeout(function(){ e.scrollIntoView(); }, 50); return; }
     if (h.indexOf('c=') === 0) return showCat(h.slice(2));
+    if (h === 'b') return showBrands();
     var p = h && P.filter(function(x){ return x.id === h; })[0];
     if (p && p.guide) return showGuide(p);
+    if (p && p.bb) return showBrands(p.id);
     if (p && p.category) return showCat(cat0(p), p.id);
     view.hidden = true; home.hidden = false;
   }

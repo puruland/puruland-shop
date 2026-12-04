@@ -473,5 +473,105 @@ window.PRODUCTS = [
     link: "https://link.coupang.com/a/i2zV4U8Nm8",
     img: "img/hc-saga-angelic.jpg",
     emoji: "🪑"
+  },
+  {
+    id: "melonswitch-1",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 1",
+    link: "https://curator.29cm.co.kr/short-link/goods/7cdsfl0j",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-2",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 2",
+    link: "https://curator.29cm.co.kr/short-link/goods/p2q87gof",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-3",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 3",
+    link: "https://curator.29cm.co.kr/short-link/goods/bzcyf0in",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-4",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 4",
+    link: "https://curator.29cm.co.kr/short-link/goods/5gbpvhu3",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-5",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 5",
+    link: "https://curator.29cm.co.kr/short-link/goods/ts11uiu9",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-6",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 6",
+    link: "https://curator.29cm.co.kr/short-link/goods/cz8ew1s5",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-7",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 7",
+    link: "https://curator.29cm.co.kr/short-link/goods/r9k3c7gm",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-8",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 8",
+    link: "https://curator.29cm.co.kr/short-link/goods/sbm1rxjl",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-9",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 9",
+    link: "https://curator.29cm.co.kr/short-link/goods/hbbpj6hk",
+    emoji: "🧸"
+  },
+  {
+    id: "melonswitch-10",
+    type: "추천템",
+    partner: "29cm",
+    category: "아기감성브랜드",
+    bb: "메론스위치",
+    name: "메론스위치 대표템 10",
+    link: "https://curator.29cm.co.kr/short-link/goods/ht5unh18",
+    emoji: "🧸"
   }
 ];
