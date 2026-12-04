@@ -66,6 +66,23 @@ window.PRODUCTS = [
     emoji: "🧥"
   },
   {
+    id: "cheese-peach-rib-homewear",
+    type: "추천템",
+    partner: "slit",
+    category: "패션템",
+    hero: true,
+    ribbon: "겨울 실내복 PICK",
+    brand: "치즈실내복",
+    name: "[26 겨울] 피치골지실내복 딱붙핏",
+    mom: "복숭아처럼 보들보들해서 집에서 하루 종일 입혀요",
+    sale: "16,900원",
+    points: ["복숭아 같은 촉감의 피치 골지 원단", "몸에 딱 붙는 핏이라 기어다녀도 편해요", "블루·옐로·핑크·베이지 등 6가지 컬러", "베베M부터 120까지 사이즈 다양"],
+    cta: "실내복 구경하러 가기 ›",
+    link: "https://slit.to/s/wrzhg6",
+    img: "https://ecimg.cafe24img.com/pg808b54315835040/cheesebb/web/product/big/20261110/419ba407321d1b3a56af5f18273def10.png",
+    emoji: "🧸"
+  },
+  {
     id: "cheese-disney-pajama",
     type: "추천템",
     partner: "slit",
