@@ -261,8 +261,8 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     var heroes = items.filter(function(p){ return p.hero; }); items = items.filter(function(p){ return !p.hero; });
     var subs = [], plain = items.filter(function(p){ if (p.sub && subs.indexOf(p.sub) < 0) subs.push(p.sub); return !p.sub; });
     var html = '<a class="back" href="#">← 전체 카테고리</a><div class="vt">' + esc(k) + '<small>' + items.length + '개</small></div>';
-    html += heroes.length > 1 ? '<div class="hrow">' + heroes.map(heroCard).join('') + '</div>' : heroes.map(heroCard).join('');
     if (k === '패션템' && (window.BRANDS || []).length) html += '<a class="bbn" href="#b"><div class="t">🧸 아기감성 ' + BRANDS.length + '개 브랜드</div><div class="s">' + BRANDS.map(function(b){ return esc(b.name); }).join(' · ') + '</div><span class="go2">브랜드별 대표템 보러가기 ›</span></a>';
+    html += heroes.length > 1 ? '<div class="hrow">' + heroes.map(heroCard).join('') + '</div>' : heroes.map(heroCard).join('');
     if (subs.length) html += '<div class="subs">' + subs.map(function(sb){ return '<a href="javascript:void(0)" onclick="document.getElementById(\'sub-' + esc(sb) + '\').scrollIntoView({behavior:\'smooth\'})">' + esc(SUBEMO[sb] || '') + esc(sb) + ' ›</a>'; }).join('') + '</div>';
     if (plain.length || !subs.length) html += '<div class="g">' + (plain.length ? plain.map(card).join('') : '<div class="empty">곧 새 아이템이 찾아와요! 🧸</div>') + '</div>';
     subs.forEach(function(sb){
