@@ -6,6 +6,7 @@
 // category : 일상템 / 패션템 / 인테리어템 / 주방템 / 이유식템 / 가성비 놀이템(1~2만원대)
 //            여러 카테고리에 같이 보이게 하려면 ["일상템", "주방템"] 처럼 써요
 // note     : 이 상품 앞에 구분선 + 안내 문구를 넣어요
+// hero     : true 로 하면 카테고리 맨 위에 큰 메인 카드로 보여요 (imgs, points, coupon, brand 사용)
 // sub      : 카테고리 안의 작은 묶음 (예: 일상템 안의 "하이체어템")
 // pick     : true 로 하면 첫 화면 PURU'S PICK 에 올라가요 (하나만)
 // name     : 상품명    mom : 엄마 말투 한 줄
@@ -43,6 +44,26 @@ window.PRODUCTS = [
     link: "https://slit.to/s/m5ywd6",
     img: "img/suupy.svg",
     emoji: "👶"
+  },
+  {
+    id: "monjello-ham-hood",
+    type: "추천템",
+    partner: "slit",
+    category: "패션템",
+    hero: true,
+    brand: "MONJELLO · 젤로베베",
+    name: "햄후드맨투맨 후디 트레이닝복",
+    mom: "후드가 바람을 막아줘서 겨울 산책룩으로 딱이에요",
+    tag: "30%",
+    sale: "34,300원",
+    price: "49,000원",
+    coupon: "쿠폰 적용 시 32,300원",
+    points: ["오가닉 코튼 드롭숄더 핏", "모양 잡힌 후드로 바람 막고 보온", "잘 안 늘어나는 소매·밑단 시보리", "넥테이핑으로 피부 쓸림 줄여줘요"],
+    cta: "푸루맘 픽 보러가기 ›",
+    link: "https://slit.to/s/7vmzhz",
+    img: "https://cdn-optimized.imweb.me/upload/S2026072292562737cdfc7/a1c35511b23a2.jpg?w=750",
+    imgs: ["https://cdn-optimized.imweb.me/upload/S2026072292562737cdfc7/a1c35511b23a2.jpg?w=750", "https://cdn-optimized.imweb.me/upload/S2026072292562737cdfc7/bbe28295e247b.jpg?w=750", "https://cdn-optimized.imweb.me/upload/S2026072292562737cdfc7/cd8f888a269f4.jpg?w=750", "https://cdn-optimized.imweb.me/upload/S2026072292562737cdfc7/0c53d352f17f4.jpg?w=750"],
+    emoji: "🧥"
   },
   {
     id: "cheese-disney-pajama",

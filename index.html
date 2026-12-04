@@ -55,6 +55,15 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
 .vt{font-family:Gyuwon;font-size:24px;margin:6px 0 14px}.vt small{font-family:Gyuwon;font-size:13px;color:#888;margin-left:4px}
 .g{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
 .divn{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin:14px 0 2px;font-size:14px;line-height:1.45;color:#5a4a3a;text-align:center}.divn:before,.divn:after{content:"";flex:1;border-top:2px dashed #c9b79c}.divn span{max-width:78%}
+.hero{font-family:Gyuwon,sans-serif;display:block;background:#fff;border:2.5px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);overflow:hidden;margin:0 0 22px;text-decoration:none;color:var(--ink)}
+.hero .hl{position:relative}.hero .hl img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#f4efe6}
+.hero .rb{position:absolute;top:12px;left:12px;background:var(--ink);color:#FFE14D;font-size:13px;padding:4px 10px;border-radius:99px}
+.hero .th{display:flex;gap:6px;padding:8px 12px 0}.hero .th img{width:54px;height:54px;object-fit:cover;border-radius:10px;border:2px solid #eee;cursor:pointer}.hero .th img.on{border-color:var(--ink)}
+.hero .hb{padding:12px 16px 16px}.hero .br{font-size:12px;color:#888;letter-spacing:.5px}.hero h2{font-size:20px;margin:4px 0 8px;line-height:1.35}
+.hero .hp{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.hero .hp em{font-style:normal;color:#ff3b5c;font-size:20px}.hero .hp b{font-size:24px}.hero .hp s{color:#aaa;font-size:13px}
+.hero .hcp{display:inline-block;margin-top:6px;background:#FFF1A8;border-radius:8px;padding:3px 9px;font-size:13px}
+.hero ul{list-style:none;padding:0;margin:12px 0 0;font-size:14px;line-height:1.7}.hero li:before{content:"✔ ";color:#1E8E3E}
+.hero .go{display:block;margin-top:14px;text-align:center;background:#ff6f9c;color:#fff;font-size:17px;padding:12px;border-radius:14px;border:2px solid var(--ink)}
 .subs{display:flex;gap:6px;flex-wrap:wrap;margin:-4px 0 14px}.subs a{font-size:13px;color:var(--ink);text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:4px 11px}
 .sh{display:flex;align-items:center;gap:8px;font-size:19px;margin:26px 0 12px;scroll-margin-top:12px}.sh img{height:34px}
 .c{background:#fff;border-radius:14px;padding:12px 10px 10px;box-shadow:0 3px 10px #00000014;display:flex;flex-direction:column;align-items:center;text-align:center;color:inherit;text-decoration:none;scroll-margin-top:20px}
@@ -151,7 +160,7 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
 <div class="cp-r it hl"><div><small class="bx">새 상품</small><br><b>19,800원</b> <small>+ 무료배송</small><br><small>다른 판매자</small></div><span>›</span></div>
 <div class="cp-pill">다른 판매자 눌러서 구매! 👆</div></div></div>
 </template>
-<script src="products.js?v=20261204a"></script>
+<script src="products.js?v=20261204b"></script>
 <script>
 (function(){
   var P = (window.PRODUCTS || []).slice();
@@ -212,11 +221,24 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     return '<a class="cat' + (c.wide ? ' wide' : '') + '" href="#c=' + encodeURIComponent(c.k) + '" style="background:' + c.bg + '"><b>' + c.k + '</b><span>' + (c.sub ? esc(c.sub) + ' · ' : '') + (n ? n + '개' : '준비 중') + '</span><img src="' + c.img + '" alt="" style="' + c.st + '"></a>';
   }).join('');
   var home = document.getElementById('home'), view = document.getElementById('view');
+  function heroCard(p){
+    var imgs = p.imgs || [p.img];
+    return '<a class="hero" id="' + esc(p.id) + '" href="' + esc(p.link) + '" target="_blank" rel="noopener">' +
+      '<div class="hl"><img class="hm" src="' + esc(imgs[0]) + '" alt=""><span class="rb">' + esc(p.ribbon || '푸루맘 MAIN PICK') + '</span></div>' +
+      (imgs.length > 1 ? '<div class="th">' + imgs.map(function(u, i){ return '<img src="' + esc(u) + '" alt=""' + (i ? '' : ' class="on"') + ' onclick="event.preventDefault();event.stopPropagation();var h=this.closest(\'.hero\');h.querySelector(\'.hm\').src=this.src;h.querySelectorAll(\'.th img\').forEach(function(x){x.classList.remove(\'on\')});this.classList.add(\'on\')">'; }).join('') + '</div>' : '') +
+      '<div class="hb"><div class="br">' + esc(p.brand || '') + '</div><h2>' + esc(p.name) + '</h2>' +
+      '<div class="hp">' + (p.tag ? '<em>' + esc(p.tag) + '</em>' : '') + '<b>' + esc(p.sale) + '</b>' + (p.price ? '<s>' + esc(p.price) + '</s>' : '') + '</div>' +
+      (p.coupon ? '<span class="hcp">🎟️ ' + esc(p.coupon) + '</span>' : '') +
+      (p.points ? '<ul>' + p.points.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') +
+      say(p, 0) + '<span class="go">' + esc(p.cta || '구경하러 가기 ›') + '</span></div></a>';
+  }
   function showCat(k, focus){
     var items = P.filter(function(p){ return inCat(p, k); });
     items.sort(function(a, b){ return (state(a) === 'closed') - (state(b) === 'closed'); });
+    var heroes = items.filter(function(p){ return p.hero; }); items = items.filter(function(p){ return !p.hero; });
     var subs = [], plain = items.filter(function(p){ if (p.sub && subs.indexOf(p.sub) < 0) subs.push(p.sub); return !p.sub; });
     var html = '<a class="back" href="#">← 전체 카테고리</a><div class="vt">' + esc(k) + '<small>' + items.length + '개</small></div>';
+    html += heroes.map(heroCard).join('');
     if (subs.length) html += '<div class="subs">' + subs.map(function(sb){ return '<a href="javascript:void(0)" onclick="document.getElementById(\'sub-' + esc(sb) + '\').scrollIntoView({behavior:\'smooth\'})">' + esc(SUBEMO[sb] || '') + esc(sb) + ' ›</a>'; }).join('') + '</div>';
     if (plain.length || !subs.length) html += '<div class="g">' + (plain.length ? plain.map(card).join('') : '<div class="empty">곧 새 아이템이 찾아와요! 🧸</div>') + '</div>';
     subs.forEach(function(sb){
