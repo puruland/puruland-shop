@@ -545,20 +545,6 @@ window.PRODUCTS = [
     emoji: "🧸"
   },
   {
-    id: "melonswitch-6",
-    type: "추천템",
-    partner: "29cm",
-    category: "아기감성브랜드",
-    bb: "메론스위치",
-    name: "메론 경량다운패딩",
-    tag: "16%",
-    sale: "83,740원",
-    price: "99,500원",
-    img: "https://img.29cm.co.kr/item/202610/11f1c22ee9628d388aaee76bd246cd10.jpg?width=720&format=webp",
-    link: "https://curator.29cm.co.kr/short-link/goods/cz8ew1s5",
-    emoji: "🧸"
-  },
-  {
     id: "melonswitch-7",
     type: "추천템",
     partner: "29cm",
