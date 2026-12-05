@@ -332,10 +332,12 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 1",
-    sale: "구경하러 가기 ›",
+    name: "타공판닷컴 원형 타공판 800x500mm 화이트",
+    mom: "비싼 자석보드 대신 이거 하나로 낱말카드 벽이 완성돼요",
+    sale: "36,900원",
     link: "https://link.coupang.com/a/jeZLTkN2cK",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9eaf/639c11d255bed1d074ad1c40c536d2b68374df2314047dcaa43b72a8c7a7.jpg",
+    emoji: "🟫"
   },
   {
     id: "pb-2",
@@ -343,10 +345,12 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 2",
-    sale: "구경하러 가기 ›",
+    name: "마그피아 조각 스티커 고무자석 5개",
+    mom: "낱말카드 뒤에 붙이기만 하면 비싼 유아용 자석이 필요 없어요",
+    sale: "7,800원",
     link: "https://link.coupang.com/a/jeZYcdEn9g",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/364503655989569-7a2dd712-3e7b-4d54-8b60-1e3fea82484f.jpg",
+    emoji: "🧲"
   },
   {
     id: "pb-3",
@@ -354,10 +358,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 3",
-    sale: "구경하러 가기 ›",
+    name: "종알종알 말 배우는 낱말카드",
+    mom: "타공판에 몇 장씩 바꿔 붙여주면 돌 전부터 단어 놀이가 돼요",
+    tag: "20%",
+    sale: "27,200원",
+    price: "34,000원",
     link: "https://link.coupang.com/a/jeZ1cm6wUu",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/10/26/11/0/e76fb38b-5eb2-49ca-a563-222d6bbf26fc.png",
+    emoji: "🃏"
   },
   {
     id: "pb-4",
@@ -365,10 +373,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 4",
-    sale: "구경하러 가기 ›",
+    name: "코멧 홈 고강도 케이블타이 20cm 200개",
+    mom: "타공판을 베이비룸에 단단히 묶어줘요",
+    tag: "56%",
+    sale: "3,850원",
+    price: "8,900원",
     link: "https://link.coupang.com/a/jeZZudYGaG",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1646808247506257-9f729630-3f56-4798-b9c2-16b9dd016dd6.png",
+    emoji: "➰"
   },
   {
     id: "pb-5",
@@ -376,10 +388,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 5",
-    sale: "구경하러 가기 ›",
+    name: "코멧 홈 고강도 케이블타이 20cm 200개",
+    mom: "넉넉하게 하나 더 쟁여두면 장난감 고정할 때도 써요",
+    tag: "56%",
+    sale: "3,850원",
+    price: "8,900원",
     link: "https://link.coupang.com/a/jeZW9v0Y0q",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1646808247506257-9f729630-3f56-4798-b9c2-16b9dd016dd6.png",
+    emoji: "➰"
   },
   {
     id: "pb-6",
@@ -387,10 +403,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 6",
-    sale: "구경하러 가기 ›",
+    name: "튤립 사운드북 아기동요세상 분홍이",
+    mom: "타공판 놀이 코너에 같이 두면 노래 들으며 집중해요",
+    tag: "10%",
+    sale: "16,650원",
+    price: "18,500원",
     link: "https://link.coupang.com/a/jeZVo6ZbVs",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/3653357266333633-20b97842-f659-48f0-b559-6da6ecd3bb1f.jpg",
+    emoji: "🌷"
   },
   {
     id: "pb-7",
@@ -398,10 +418,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 7",
-    sale: "구경하러 가기 ›",
+    name: "아기 똑똑 동요 튤립 사운드북",
+    mom: "꾹꾹 누르면 동요가 나와서 혼자서도 잘 놀아요",
+    tag: "10%",
+    sale: "16,650원",
+    price: "18,500원",
     link: "https://link.coupang.com/a/jeZVQXUqvk",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/737988941568516-93bfda56-301a-466b-8834-473c1cdb8858.jpg",
+    emoji: "🎵"
   },
   {
     id: "pb-8",
@@ -409,10 +433,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 8",
-    sale: "구경하러 가기 ›",
+    name: "튤립 사운드북 한글 놀이 동요",
+    mom: "낱말카드랑 같이 쓰면 한글 노래로 단어가 쏙쏙 들어가요",
+    tag: "10%",
+    sale: "16,650원",
+    price: "18,500원",
     link: "https://link.coupang.com/a/jeZTBwDSE0",
-    emoji: "🧩"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2023/07/18/18/0/fc09b9cb-c5ca-428b-b0cd-45a2b30487c1.jpg",
+    emoji: "🔤"
   },
   {
     id: "hc-lunell-tray-cover",
