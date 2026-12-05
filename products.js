@@ -327,76 +327,92 @@ window.PRODUCTS = [
     emoji: "🧤"
   },
   {
-    id: "pb-pegboard",
+    id: "pb-1",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판",
-    mom: "비싼 자석보드 없이 이거 하나로 낱말카드 벽 완성이에요",
+    name: "타공판 놀이템 1",
     sale: "구경하러 가기 ›",
-    link: "https://link.coupang.com/a/grCJhl2B2W",
-    emoji: "🟫"
+    link: "https://link.coupang.com/a/jeZLTkN2cK",
+    emoji: "🧩"
   },
   {
-    id: "pb-cable-tie",
+    id: "pb-2",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "장난감 연결 타이",
-    mom: "타공판을 베이비룸에 단단히 묶어줘요",
+    name: "타공판 놀이템 2",
     sale: "구경하러 가기 ›",
-    link: "https://link.coupang.com/a/grwG2vokpw",
-    emoji: "➰"
+    link: "https://link.coupang.com/a/jeZYcdEn9g",
+    emoji: "🧩"
   },
   {
-    id: "pb-baby-room",
+    id: "pb-3",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "베이비룸 울타리",
-    mom: "베이비룸에 달면 더 좋고, 없어도 세워둘 곳만 있으면 OK",
+    name: "타공판 놀이템 3",
     sale: "구경하러 가기 ›",
-    link: "https://link.coupang.com/a/glAuloKs3g",
-    emoji: "🏠"
+    link: "https://link.coupang.com/a/jeZ1cm6wUu",
+    emoji: "🧩"
   },
   {
-    id: "pb-song-tulip",
+    id: "pb-4",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "동요 튤립",
-    mom: "타공판 놀이 코너에 같이 두는 동요 장난감이에요",
+    name: "타공판 놀이템 4",
     sale: "구경하러 가기 ›",
-    link: "https://link.coupang.com/a/glAGViu8Hs",
-    emoji: "🌷"
+    link: "https://link.coupang.com/a/jeZZudYGaG",
+    emoji: "🧩"
   },
   {
-    id: "pb-word-cards",
+    id: "pb-5",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "낱말카드",
-    mom: "자석 붙여서 타공판에 몇 장씩 바꿔 붙여주면 돌 전부터 단어 놀이 끝이에요",
+    name: "타공판 놀이템 5",
     sale: "구경하러 가기 ›",
-    link: "https://link.coupang.com/a/jeTU8yCDIW",
-    emoji: "🃏"
+    link: "https://link.coupang.com/a/jeZW9v0Y0q",
+    emoji: "🧩"
   },
   {
-    id: "pb-sticker-magnet",
+    id: "pb-6",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "스티커 자석",
-    mom: "낱말카드 뒤에 붙이기만 하면 비싼 유아용 자석 없이도 OK예요",
+    name: "타공판 놀이템 6",
     sale: "구경하러 가기 ›",
-    link: "https://link.coupang.com/a/jeTZaGS2Im",
-    emoji: "🧲"
+    link: "https://link.coupang.com/a/jeZVo6ZbVs",
+    emoji: "🧩"
+  },
+  {
+    id: "pb-7",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "타공판 놀이템 7",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jeZVQXUqvk",
+    emoji: "🧩"
+  },
+  {
+    id: "pb-8",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "타공판 놀이템 8",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jeZTBwDSE0",
+    emoji: "🧩"
   },
   {
     id: "hc-lunell-tray-cover",
