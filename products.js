@@ -375,28 +375,28 @@ window.PRODUCTS = [
     emoji: "🌷"
   },
   {
-    id: "pb-item-5",
+    id: "pb-word-cards",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 ①",
-    mom: "푸루랑 타공판 놀이할 때 같이 쓰는 템이에요",
+    name: "낱말카드",
+    mom: "자석 붙여서 타공판에 몇 장씩 바꿔 붙여주면 돌 전부터 단어 놀이 끝이에요",
     sale: "구경하러 가기 ›",
     link: "https://link.coupang.com/a/jeTU8yCDIW",
-    emoji: "🧲"
+    emoji: "🃏"
   },
   {
-    id: "pb-item-6",
+    id: "pb-sticker-magnet",
     type: "추천템",
     partner: "coupang",
     category: "일상템",
     sub: "타공판놀이",
-    name: "타공판 놀이템 ②",
-    mom: "푸루랑 타공판 놀이할 때 같이 쓰는 템이에요",
+    name: "스티커 자석",
+    mom: "낱말카드 뒤에 붙이기만 하면 비싼 유아용 자석 없이도 OK예요",
     sale: "구경하러 가기 ›",
     link: "https://link.coupang.com/a/jeTZaGS2Im",
-    emoji: "🃏"
+    emoji: "🧲"
   },
   {
     id: "hc-lunell-tray-cover",
