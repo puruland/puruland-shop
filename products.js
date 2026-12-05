@@ -327,6 +327,54 @@ window.PRODUCTS = [
     emoji: "🧤"
   },
   {
+    id: "pb-pegboard",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "타공판",
+    mom: "비싼 자석보드 없이 이거 하나로 낱말카드 벽 완성이에요",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/grCJhl2B2W",
+    emoji: "🟫"
+  },
+  {
+    id: "pb-cable-tie",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "장난감 연결 타이",
+    mom: "타공판을 베이비룸에 단단히 묶어줘요",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/grwG2vokpw",
+    emoji: "➰"
+  },
+  {
+    id: "pb-baby-room",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "베이비룸 울타리",
+    mom: "베이비룸에 달면 더 좋고, 없어도 세워둘 곳만 있으면 OK",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/glAuloKs3g",
+    emoji: "🏠"
+  },
+  {
+    id: "pb-song-tulip",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "동요 튤립",
+    mom: "타공판 놀이 코너에 같이 두는 동요 장난감이에요",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/glAGViu8Hs",
+    emoji: "🌷"
+  },
+  {
     id: "hc-lunell-tray-cover",
     type: "추천템",
     partner: "naver",
