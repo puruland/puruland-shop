@@ -375,6 +375,30 @@ window.PRODUCTS = [
     emoji: "🌷"
   },
   {
+    id: "pb-item-5",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "타공판 놀이템 ①",
+    mom: "푸루랑 타공판 놀이할 때 같이 쓰는 템이에요",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jeTU8yCDIW",
+    emoji: "🧲"
+  },
+  {
+    id: "pb-item-6",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "타공판 놀이템 ②",
+    mom: "푸루랑 타공판 놀이할 때 같이 쓰는 템이에요",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jeTZaGS2Im",
+    emoji: "🃏"
+  },
+  {
     id: "hc-lunell-tray-cover",
     type: "추천템",
     partner: "naver",
