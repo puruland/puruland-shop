@@ -198,6 +198,7 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     {k:'가성비 놀이템', sub:'1~2만원대', bg:'#FFE9D6', img:'img/cat-play.svg', st:'right:12px;bottom:6px;height:100px', wide:1}
   ];
   var SUBIMG = {'하이체어템': 'img/cat-highchair.svg', '방한용품': 'img/sub-winter.svg'};
+  var SUBTOP = {'타공판놀이': 'img/howto-pegboard.jpg'};
   var SUBEMO = {'하이체어템': '🪑 ', '방한용품': '🧤 ', '타공판놀이': '🧩 '};
   var today = new Date(); today.setHours(0,0,0,0);
   function diff(s){ return Math.round((new Date(s + 'T00:00:00') - today) / 864e5); }
@@ -267,7 +268,7 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     if (plain.length || !subs.length) html += '<div class="g">' + (plain.length ? plain.map(card).join('') : '<div class="empty">곧 새 아이템이 찾아와요! 🧸</div>') + '</div>';
     subs.forEach(function(sb){
       var its = items.filter(function(p){ return p.sub === sb; });
-      html += '<div class="sh" id="sub-' + esc(sb) + '">' + (SUBIMG[sb] ? '<img src="' + SUBIMG[sb] + '" alt="">' : '') + esc(sb) + '<small style="font-size:13px;color:#888">' + its.length + '개</small></div><div class="g">' + its.map(card).join('') + '</div>';
+      html += '<div class="sh" id="sub-' + esc(sb) + '">' + (SUBIMG[sb] ? '<img src="' + SUBIMG[sb] + '" alt="">' : '') + esc(sb) + '<small style="font-size:13px;color:#888">' + its.length + '개</small></div>' + (SUBTOP[sb] ? '<img src="' + SUBTOP[sb] + '" alt="' + esc(sb) + ' 만드는 법" loading="lazy" style="display:block;width:100%;max-width:540px;margin:4px auto 16px;border-radius:16px">' : '') + '<div class="g">' + its.map(card).join('') + '</div>';
     });
     view.innerHTML = html;
     home.hidden = true; view.hidden = false;
