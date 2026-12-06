@@ -307,6 +307,8 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
   function route(){
     var h = decodeURIComponent(location.hash.slice(1));
     if (h === 'c=하이체어'){ showCat('일상템'); var e = document.getElementById('sub-하이체어템'); if (e) setTimeout(function(){ e.scrollIntoView(); }, 50); return; }
+    var SHORT = {toy: '엄마들이 물어보는 장난감 잇템', play: '타공판놀이', chair: '하이체어템', winter: '방한용품'};
+    if (SHORT[h]) h = 's=' + SHORT[h];
     if (h.indexOf('s=') === 0){ var sb = h.slice(2), sp = P.filter(function(x){ return x.sub === sb; })[0];
       if (sp){ showCat(cat0(sp)); setTimeout(function(){ var e = document.getElementById('sub-' + sb); if (e) e.scrollIntoView(); }, 80); return; } }
     if (h.indexOf('c=') === 0) return showCat(h.slice(2));
