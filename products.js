@@ -447,10 +447,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "엄마들이 물어보는 장난감 잇템",
-    name: "장난감 잇템 1",
-    sale: "구경하러 가기 ›",
+    name: "아장아장 아기 오리랑 마마덕",
+    mom: "줄 잡고 끌면 오리가 졸졸 따라와서 걸음마 연습할 때 최고예요",
+    tag: "30%",
+    sale: "42,000원",
+    price: "60,000원",
     link: "https://link.coupang.com/a/jfOUGR3FPE",
-    emoji: "🧸"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bd60/da883125e6e13eb66bc6c7b42a1aa35412aa85a2d13be11cd330fe89b457.jpg",
+    emoji: "🦆"
   },
   {
     id: "toy-2",
@@ -458,10 +462,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "엄마들이 물어보는 장난감 잇템",
-    name: "장난감 잇템 2",
-    sale: "구경하러 가기 ›",
+    name: "커들반 책 읽어주는 마더구스 멜로디완구",
+    mom: "엄마 목 아플 때 대신 책 읽어주고 노래도 불러줘요",
+    tag: "4%",
+    sale: "44,900원",
+    price: "47,000원",
     link: "https://link.coupang.com/a/jfOOp3UUzA",
-    emoji: "🧸"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/hrllikl0/2bf2a01603874629b3ea2d1611893e00.jpg",
+    emoji: "📖"
   },
   {
     id: "toy-3",
@@ -469,10 +477,12 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "엄마들이 물어보는 장난감 잇템",
-    name: "장난감 잇템 3",
-    sale: "구경하러 가기 ›",
+    name: "윈펀 똑똑한 무선 강아지 친구",
+    mom: "리모컨으로 움직이는 강아지라 기어다니는 아기가 쫓아다니며 놀아요",
+    sale: "32,800원",
     link: "https://link.coupang.com/a/jfO3VBwPRs",
-    emoji: "🧸"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bbf7/68d1e92643c92e8251e696603b12b4d0c7c16b533c05b71c19744a0f04c8.jpg",
+    emoji: "🐶"
   },
   {
     id: "toy-4",
@@ -480,10 +490,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "엄마들이 물어보는 장난감 잇템",
-    name: "장난감 잇템 4",
-    sale: "구경하러 가기 ›",
+    name: "아이블린 쩜플 터미타임 멜로디 녹음 장난감 통통크랩",
+    mom: "엄마 목소리를 녹음해두면 터미타임 때 울지 않고 버텨요",
+    tag: "45%",
+    sale: "21,900원",
+    price: "40,000원",
     link: "https://link.coupang.com/a/jfOZOsjH5w",
-    emoji: "🧸"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5cc1/f75729f3b0c3128ae9086456e5d7ed7104fa8425131c2b46c05bd322af13.jpg",
+    emoji: "🦀"
   },
   {
     id: "toy-5",
@@ -491,10 +505,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "엄마들이 물어보는 장난감 잇템",
-    name: "장난감 잇템 5",
-    sale: "구경하러 가기 ›",
+    name: "베이비아인슈타인 매직터치 드럼",
+    mom: "살짝만 쳐도 소리가 나서 손힘 약한 아기도 신나게 두드려요",
+    tag: "25%",
+    sale: "45,900원",
+    price: "62,000원",
     link: "https://link.coupang.com/a/jfOSY1c3LU",
-    emoji: "🧸"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/images/2018/11/14/11/7/ec0e7f3a-4ab6-45dd-86bc-648ad3aed4e5.jpg",
+    emoji: "🥁"
   },
   {
     id: "hc-lunell-tray-cover",
