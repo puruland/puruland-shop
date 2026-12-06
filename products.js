@@ -442,6 +442,61 @@ window.PRODUCTS = [
     emoji: "🔤"
   },
   {
+    id: "toy-1",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "엄마들이 물어보는 장난감 잇템",
+    name: "장난감 잇템 1",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jfOUGR3FPE",
+    emoji: "🧸"
+  },
+  {
+    id: "toy-2",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "엄마들이 물어보는 장난감 잇템",
+    name: "장난감 잇템 2",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jfOOp3UUzA",
+    emoji: "🧸"
+  },
+  {
+    id: "toy-3",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "엄마들이 물어보는 장난감 잇템",
+    name: "장난감 잇템 3",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jfO3VBwPRs",
+    emoji: "🧸"
+  },
+  {
+    id: "toy-4",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "엄마들이 물어보는 장난감 잇템",
+    name: "장난감 잇템 4",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jfOZOsjH5w",
+    emoji: "🧸"
+  },
+  {
+    id: "toy-5",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "엄마들이 물어보는 장난감 잇템",
+    name: "장난감 잇템 5",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jfOSY1c3LU",
+    emoji: "🧸"
+  },
+  {
     id: "hc-lunell-tray-cover",
     type: "추천템",
     partner: "naver",
