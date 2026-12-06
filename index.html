@@ -268,7 +268,7 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
     if (plain.length || !subs.length) html += '<div class="g">' + (plain.length ? plain.map(card).join('') : '<div class="empty">곧 새 아이템이 찾아와요! 🧸</div>') + '</div>';
     subs.forEach(function(sb){
       var its = items.filter(function(p){ return p.sub === sb; });
-      html += '<div class="sh" id="sub-' + esc(sb) + '">' + (SUBIMG[sb] ? '<img src="' + SUBIMG[sb] + '" alt="">' : '') + esc(sb) + '<small style="font-size:13px;color:#888">' + its.length + '개</small></div>' + (SUBTOP[sb] ? '<img src="' + SUBTOP[sb] + '" alt="' + esc(sb) + ' 만드는 법" loading="lazy" style="display:block;width:100%;max-width:540px;margin:4px auto 16px;border-radius:16px">' : '') + '<div class="g">' + its.map(card).join('') + '</div>';
+      html += '<div class="sh" id="sub-' + esc(sb) + '">' + (SUBIMG[sb] ? '<img src="' + SUBIMG[sb] + '" alt="">' : '') + esc(sb) + '<small style="font-size:13px;color:#888">' + its.length + '개</small></div>' + (SUBTOP[sb] ? '<img src="' + SUBTOP[sb] + '" alt="' + esc(sb) + ' 만드는 법" loading="lazy" style="display:block;width:auto;max-width:100%;max-height:50vh;margin:4px auto 16px;border-radius:16px">' : '') + '<div class="g">' + its.map(card).join('') + '</div>';
     });
     view.innerHTML = html;
     home.hidden = true; view.hidden = false;
