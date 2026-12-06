@@ -368,6 +368,20 @@ window.PRODUCTS = [
     emoji: "🃏"
   },
   {
+    id: "pb-9",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "타공판놀이",
+    name: "엄마랑 낱말카드 150장 세이펜 호환 (훈민출판사)",
+    mom: "세이펜으로 콕 찍으면 소리가 나와서 혼자서도 단어 놀이해요",
+    tag: "22%",
+    sale: "19,500원",
+    link: "https://link.coupang.com/a/jfuOvkDppk",
+    img: "img/pb-mom-wordcard150.jpg",
+    emoji: "🃏"
+  },
+  {
     id: "pb-5",
     type: "추천템",
     partner: "coupang",
