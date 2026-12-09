@@ -47,5 +47,20 @@ window.PRODUCTS = (window.PRODUCTS || []).concat([
     link: "https://link.coupang.com/a/jkHkmaVxkW",
     img: "img/laundry-mamilu.svg",
     emoji: "🧺"
+  },
+  {
+    id: "laundry-momchoice-soda",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "세탁템",
+    name: "엄마의선택 과탄산소다 표백제 1kg 3개",
+    mom: "지퍼백이라 덜어 쓰기 편해요! 흰 아기옷 삶은 듯 뽀얗게",
+    tag: "51%",
+    sale: "11,880원",
+    price: "24,300원",
+    link: "https://link.coupang.com/a/jkIFXtxgWW",
+    img: "img/laundry-momchoice.svg",
+    emoji: "🧺"
   }
 ]);
