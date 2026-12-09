@@ -24,13 +24,11 @@ window.PRODUCTS = (window.PRODUCTS || []).concat([
     partner: "coupang",
     category: "일상템",
     sub: "세탁템",
-    name: "폴메디슨 키즈 아토 표백제 + 계량스푼 세트 1kg 2개",
+    name: "폴메디슨 키즈 아토 표백제 + 계량스푼 세트 1kg",
     mom: "아기 옷 누런 얼룩엔 과탄산! 국내산 100%라 아기 빨래에도 안심",
-    tag: "10%",
-    sale: "19,170원",
-    price: "21,300원",
-    link: "https://link.coupang.com/a/jkHmj3EH8u",
-    img: "img/laundry-atobleach.svg",
+    sale: "12,300원",
+    link: "https://link.coupang.com/a/jkIJPlSJJk",
+    img: "img/laundry-ato1.svg",
     emoji: "🧺"
   },
   {
