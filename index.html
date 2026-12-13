@@ -86,12 +86,18 @@ h1{font-family:Gyuwon;font-weight:400;font-size:44px;background:#fff;border:3px 
 .hrow .hero ul{font-size:11px;line-height:1.55;margin-top:7px}
 .hrow .hero .say{display:none}
 .hrow .hero .go{margin-top:auto;font-size:13px;padding:8px 4px;border-radius:11px}.hrow .hero ul+.go,.hrow .hero .hcp+.go{margin-top:10px}
-body.pmode .ad,body.pmode .contact,body.pmode .disc{display:none}
+body.pmode .ad,body.pmode .contact,body.pmode .disc,body.pmode .end{display:none}
 .pv{padding:8px 0 30px}.pv .pt{font-size:23px;line-height:1.35;margin:6px 0 6px}.pv .pd{font-size:15px;color:#6a5a48;margin:0 0 14px;line-height:1.5}
 .pv .how{background:#fff;border:2.5px solid var(--ink);border-radius:16px;padding:12px 14px;margin:0 0 16px;font-size:14px;line-height:1.7}.pv .how b{background:#FFE14D;border-radius:6px;padding:0 5px}
 .pv .pcopy{display:block;width:100%;font-family:inherit;font-size:18px;color:#fff;background:#ff6f9c;border:2.5px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);padding:12px;margin:0 0 12px;cursor:pointer}.pv .pcopy.ok{background:#1E8E3E}
 .pv pre{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.55;background:#FFFDF7;border:2px dashed #c9b79c;border-radius:12px;padding:12px;max-height:55vh;overflow:auto;margin:0;-webkit-user-select:all;user-select:all}
 .pv .pf{text-align:center;font-size:13px;color:#9a8a76;margin-top:18px}.pv .pf a{color:inherit}
+.pv .en{display:block;font-size:.82em;color:#8a7a66;margin-top:2px}.pv .how .en{display:inline;font-size:12px;margin:0}
+.pv .pcopy small{display:block;font-size:13px;opacity:.9}
+.pb{padding:6px 0 30px}.pb .bt{font-size:15px;margin:4px 0 10px}.pb .bt b{font-size:19px}.pb table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+.pb th{font-weight:400;color:#9a8a76;font-size:12px;text-align:left;padding:8px 6px;border-bottom:2px solid #c9b79c}.pb th.d,.pb td.d{text-align:right;white-space:nowrap;width:78px;color:#9a8a76;font-size:12px}
+.pb td{padding:11px 6px;border-bottom:1px solid #eee2d0;vertical-align:top}.pb td a{color:var(--ink);text-decoration:none}.pb td .en{display:block;font-size:12px;color:#9a8a76;margin-top:2px}.pb td .no{color:#b8a88f;font-size:12px;margin-right:6px}
+.pb .pg{display:flex;justify-content:center;gap:6px;margin-top:14px}.pb .pg a{min-width:28px;text-align:center;padding:3px 6px;border:1px solid transparent;color:var(--ink);text-decoration:none;font-size:13px}.pb .pg a.on{border-color:#c9b79c;background:#fff}
 .subs{display:flex;gap:6px;flex-wrap:wrap;margin:-4px 0 14px}.subs a{font-size:13px;color:var(--ink);text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:4px 11px}
 .sh{display:flex;align-items:center;gap:8px;font-size:20px;margin:30px 0 14px;padding:8px 12px 8px 14px;background:#FFE14D;border:2.5px solid var(--ink);border-radius:16px;box-shadow:3px 3px 0 var(--ink);scroll-margin-top:12px}.sh img{height:34px}.sh .se{font-size:24px}.sh small{margin-left:auto;font-size:13px!important;color:var(--ink)!important;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:1px 9px}
 .c{background:#fff;border-radius:14px;padding:12px 10px 10px;box-shadow:0 3px 10px #00000014;display:flex;flex-direction:column;align-items:center;text-align:center;color:inherit;text-decoration:none;scroll-margin-top:20px}
@@ -190,7 +196,7 @@ body.pmode .ad,body.pmode .contact,body.pmode .disc{display:none}
 </template>
 <script src="products.js?v=20261206f"></script>
 <script src="brands.js?v=20261204l"></script>
-<script src="prompts.js?v=20261213a"></script>
+<script src="prompts.js?v=20261213b"></script>
 <script>
 (function(){
   var P = (window.PRODUCTS || []).slice();
@@ -314,24 +320,36 @@ body.pmode .ad,body.pmode .contact,body.pmode .disc{display:none}
   function showPrompt(id){
     var q = (window.PROMPTS || []).filter(function(x){ return x.id === id; })[0];
     document.body.classList.add('pmode');
-    if (!q){ view.innerHTML = '<div class="pv"><div class="pt">앗, 없는 프롬프트예요 🥲</div><div class="pd">링크를 다시 확인해 주세요.</div></div>'; }
+    if (!q){ view.innerHTML = '<div class="pv"><div class="pt">앗, 없는 프롬프트예요 🥲<span class="en">Oops, this prompt doesn\'t exist.</span></div><div class="pd">링크를 다시 확인해 주세요. <span class="en">Please check the link again.</span></div></div>'; }
     else {
-      view.innerHTML = '<div class="pv"><div class="pt">' + esc(q.title) + '</div>' + (q.desc ? '<div class="pd">' + esc(q.desc) + '</div>' : '') +
-        '<div class="how">① 아기 정면 사진을 준비해요<br>② 아래 <b>프롬프트 복사</b> 버튼을 눌러요<br>③ 챗GPT·제미나이 같은 이미지 AI에 <b>사진 + 프롬프트</b>를 같이 넣어요</div>' +
-        '<button class="pcopy" type="button" id="pcopy">📋 프롬프트 복사하기</button><pre id="ptext">' + esc(q.prompt) + '</pre>' +
-        '<div class="pf">프롬프트 나눔 · <a href="https://www.instagram.com/puruland_/" target="_blank" rel="noopener">@puruland_</a></div></div>';
+      view.innerHTML = '<div class="pv"><div class="pt">' + esc(q.title) + (q.titleEn ? '<span class="en">' + esc(q.titleEn) + '</span>' : '') + '</div>' + (q.desc ? '<div class="pd">' + esc(q.desc) + (q.descEn ? '<span class="en">' + esc(q.descEn) + '</span>' : '') + '</div>' : '') +
+        '<div class="how">① 아기 정면 사진을 준비해요 <span class="en">(Prepare a front-facing baby photo)</span><br>② 아래 <b>프롬프트 복사</b> 버튼을 눌러요 <span class="en">(Tap Copy Prompt below)</span><br>③ 챗GPT·제미나이 같은 이미지 AI에 <b>사진 + 프롬프트</b>를 같이 넣어요 <span class="en">(Upload the photo + paste the prompt into an image AI like ChatGPT or Gemini)</span></div>' +
+        '<button class="pcopy" type="button" id="pcopy">📋 프롬프트 복사하기 (Copy Prompt)</button><pre id="ptext">' + esc(q.prompt) + '</pre>' +
+        '<div class="pf">프롬프트 나눔 (Prompt Share) · <a href="https://www.instagram.com/puruland_/" target="_blank" rel="noopener">@puruland_</a></div></div>';
       document.getElementById('pcopy').onclick = function(){
         var btn = this, txt = q.prompt;
-        function done(){ btn.textContent = '✔ 복사됐어요! AI에 붙여넣기 하세요'; btn.classList.add('ok'); setTimeout(function(){ btn.textContent = '📋 프롬프트 복사하기'; btn.classList.remove('ok'); }, 2200); }
+        function done(){ btn.textContent = '✔ 복사됐어요! (Copied!)'; btn.classList.add('ok'); setTimeout(function(){ btn.textContent = '📋 프롬프트 복사하기 (Copy Prompt)'; btn.classList.remove('ok'); }, 2200); }
         function fb(){ var ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.focus(); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
         try { if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done, fb); else fb(); } catch(e){ fb(); }
       };
     }
     home.hidden = true; view.hidden = false; window.scrollTo(0, 0);
   }
+  function showPromptBoard(pg){
+    document.body.classList.add('pmode');
+    var L = window.PROMPTS || [], per = 10, pages = Math.max(1, Math.ceil(L.length / per)); pg = Math.min(Math.max(1, pg || 1), pages);
+    var rows = L.slice((pg - 1) * per, pg * per).map(function(q, i){
+      var no = L.length - ((pg - 1) * per + i);
+      return '<tr><td><a href="#p=' + esc(q.id) + '"><span class="no">' + no + '</span>' + esc(q.title) + (q.titleEn ? '<span class="en">' + esc(q.titleEn) + '</span>' : '') + '</a></td><td class="d">' + esc((q.date || '').replace(/-/g, '. ')) + '.</td></tr>';
+    }).join('');
+    var nav = ''; for (var k = 1; k <= pages; k++) nav += '<a href="#prompts=' + k + '"' + (k === pg ? ' class="on"' : '') + '>' + k + '</a>';
+    view.innerHTML = '<div class="pb"><div class="bt"><b>프롬프트 나눔</b> ' + L.length + '개의 글</div><table><tr><th>글 제목</th><th class="d">작성일</th></tr>' + (rows || '<tr><td colspan="2">아직 글이 없어요</td></tr>') + '</table>' + (pages > 1 ? '<div class="pg">' + nav + '</div>' : '') + '</div>';
+    home.hidden = true; view.hidden = false; window.scrollTo(0, 0);
+  }
   function route(){
     var h = decodeURIComponent(location.hash.slice(1));
     if (h.indexOf('p=') === 0) return showPrompt(h.slice(2));
+    if (h === 'prompts' || h.indexOf('prompts=') === 0) return showPromptBoard(parseInt(h.split('=')[1], 10));
     document.body.classList.remove('pmode');
     if (h === 'c=하이체어'){ showCat('일상템'); var e = document.getElementById('sub-하이체어템'); if (e) setTimeout(function(){ e.scrollIntoView(); }, 50); return; }
     var SHORT = {toy: '엄마들이 물어보는 장난감 잇템', play: '타공판놀이', chair: '하이체어템', winter: '방한용품'};
