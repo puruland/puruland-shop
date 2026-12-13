@@ -92,7 +92,7 @@ body.pmode .ad,body.pmode .contact,body.pmode .disc,body.pmode .end{display:none
 .pv .pcopy{display:block;width:100%;font-family:inherit;font-size:18px;color:#fff;background:#ff6f9c;border:2.5px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);padding:12px;margin:0 0 12px;cursor:pointer}.pv .pcopy.ok{background:#1E8E3E}
 .pv pre{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.55;background:#FFFDF7;border:2px dashed #c9b79c;border-radius:12px;padding:12px;max-height:55vh;overflow:auto;margin:0;-webkit-user-select:all;user-select:all}
 .pv .pf{text-align:center;font-size:13px;color:#9a8a76;margin-top:18px}.pv .pf a{color:inherit}
-.pv .en{display:block;font-size:.82em;color:#8a7a66;margin-top:2px}.pv .how .en{display:inline;font-size:12px;margin:0}
+.pv .en{display:block;font-size:.82em;color:#8a7a66;margin-top:2px}.pv .how .hs{margin:2px 0 8px}.pv .how .hs:last-child{margin-bottom:0}.pv .how .en{display:block;font-size:12.5px;line-height:1.5;margin:1px 0 0 22px}.pv .how .en b{background:#FFF1A8}
 .pv .pcopy small{display:block;font-size:13px;opacity:.9}
 .pb{padding:6px 0 30px}.pb .bt{font-size:15px;margin:4px 0 10px}.pb .bt b{font-size:19px}.pb table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
 .pb th{font-weight:400;color:#9a8a76;font-size:12px;text-align:left;padding:8px 6px;border-bottom:2px solid #c9b79c}.pb th.d,.pb td.d{text-align:right;white-space:nowrap;width:78px;color:#9a8a76;font-size:12px}
@@ -323,7 +323,7 @@ body.pmode .ad,body.pmode .contact,body.pmode .disc,body.pmode .end{display:none
     if (!q){ view.innerHTML = '<div class="pv"><div class="pt">앗, 없는 프롬프트예요 🥲<span class="en">Oops, this prompt doesn\'t exist.</span></div><div class="pd">링크를 다시 확인해 주세요. <span class="en">Please check the link again.</span></div></div>'; }
     else {
       view.innerHTML = '<div class="pv"><div class="pt">' + esc(q.title) + (q.titleEn ? '<span class="en">' + esc(q.titleEn) + '</span>' : '') + '</div>' + (q.desc ? '<div class="pd">' + esc(q.desc) + (q.descEn ? '<span class="en">' + esc(q.descEn) + '</span>' : '') + '</div>' : '') +
-        '<div class="how">① 아기 정면 사진을 준비해요 <span class="en">(Prepare a front-facing baby photo)</span><br>② 아래 <b>프롬프트 복사</b> 버튼을 눌러요 <span class="en">(Tap Copy Prompt below)</span><br>③ 챗GPT·제미나이 같은 이미지 AI에 <b>사진 + 프롬프트</b>를 같이 넣어요 <span class="en">(Upload the photo + paste the prompt into an image AI like ChatGPT or Gemini)</span></div>' +
+        '<div class="how"><div class="hs">① 아기 정면 사진을 준비해요<span class="en">Prepare a front-facing photo of your baby</span></div><div class="hs">② 아래 <b>프롬프트 복사</b> 버튼을 눌러요<span class="en">Tap <b>Copy Prompt</b> below</span></div><div class="hs">③ 챗GPT·제미나이 같은 이미지 AI에 <b>사진 + 프롬프트</b>를 같이 넣어요<span class="en">Upload the <b>photo + prompt</b> to an image AI like ChatGPT or Gemini</span></div></div>' +
         '<button class="pcopy" type="button" id="pcopy">📋 프롬프트 복사하기 (Copy Prompt)</button><pre id="ptext">' + esc(q.prompt) + '</pre>' +
         '<div class="pf">프롬프트 나눔 (Prompt Share) · <a href="https://www.instagram.com/puruland_/" target="_blank" rel="noopener">@puruland_</a></div></div>';
       document.getElementById('pcopy').onclick = function(){
