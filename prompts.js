@@ -3,6 +3,15 @@
 // 새 글은 맨 위에 추가하면 목록에서도 맨 위에 보여요
 window.PROMPTS = [
   {
+    id: "chili",
+    date: "2026-12-14",
+    title: "고추 말리는 시골 농부 아기 배경화면 🌶️",
+    titleEn: "Little Farmer Baby Drying Red Chili Peppers 🌶️",
+    desc: "아기 사진 한 장으로 만드는 가을 시골 고추 말리기 감성 잠금화면이에요.",
+    descEn: "A cozy Korean countryside autumn lock screen made from just one baby photo.",
+    prompt: "Create a photorealistic, heartwarming vertical smartphone wallpaper using the uploaded baby photo as the primary facial reference.\n\nPreserve the baby's original facial identity, natural eye shape, chubby cheeks, nose, lips, skin tone, and adorable baby proportions as accurately as possible.\n\nSCENE:\nA peaceful traditional Korean countryside courtyard during golden autumn afternoon. Hundreds of vibrant red chili peppers are spread naturally across large woven straw mats to dry under the warm sunlight. Traditional Korean earthenware jars, a rustic stone wall, distant mountains, and a cozy countryside house create a nostalgic atmosphere.\n\nBABY:\nThe baby is sitting on a tiny wooden stool among the red chili peppers, holding a large red chili pepper with both hands and looking at it with an adorably serious and slightly puzzled expression, as if working very hard on the family farm.\n\nOUTFIT:\nA charming miniature Korean countryside farmer outfit.\n- A vintage floral headscarf tied gently under the chin\n- A small woven straw hat\n- A mustard-yellow knitted sweater\n- A burgundy quilted vest\n- Traditional dark floral countryside pants\n- Tiny pink rubber gloves\n- Adorable yellow rubber boots\n\nSCALE AND COMPOSITION:\nThe baby should appear delightfully small within the countryside environment, with a subtle storybook-like sense of scale, while remaining clearly visible and recognizable.\n\nThe baby's entire body should occupy approximately 25–30% of the image height. Avoid making the baby extremely miniature or disproportionately large.\n\nPosition the baby in the lower-middle portion of the frame. Leave generous, visually calm negative space in the upper 35% of the image for a smartphone lock screen clock.\n\nVISUAL STYLE:\nWarm cinematic photography, soft golden sunlight, delicate natural shadows, rich autumn colors, realistic skin texture, detailed fabrics, beautiful depth of field, nostalgic Korean countryside atmosphere, and subtle analog film aesthetics.\n\nThe result should feel like a precious moment captured in a heartwarming Korean countryside movie.\n\nIMPORTANT:\n- Only one baby in the entire image.\n- No adults, microphones, interview scenes, or cameras.\n- No text, subtitles, logos, or watermarks.\n- No exaggerated head size or cartoon-like facial features.\n- No plastic doll appearance.\n- Keep the baby's full body and boots visible.\n- Maintain realistic anatomy and natural proportions.\n\nVertical 9:16 smartphone wallpaper.\nUltra-high resolution, premium photographic quality.\n\nGenerate the image directly."
+  },
+  {
     id: "kimchi",
     date: "2026-12-13",
     title: "김장철 배추 속 미니어처 아기 배경화면 🥬",
