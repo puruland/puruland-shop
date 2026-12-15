@@ -62,3 +62,5 @@ window.PRODUCTS = (window.PRODUCTS || []).concat([
     emoji: "🧺"
   }
 ]);
+
+document.write('<script src="products-bag.js?v=20261215"><\/script>');
