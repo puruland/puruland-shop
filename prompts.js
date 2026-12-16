@@ -3,6 +3,15 @@
 // 새 글은 맨 위에 추가하면 목록에서도 맨 위에 보여요
 window.PROMPTS = [
   {
+    id: "chick",
+    date: "2026-12-16",
+    title: "달걀판 속 아기 병아리 6구 배경화면 🐣",
+    titleEn: "Six Baby Chicks in an Egg Carton 🐣",
+    desc: "아기 사진 한 장으로 만드는, 폰 켤 때마다 웃음 터지는 병아리 잠금화면이에요.",
+    descEn: "A lock screen that makes you smile every time, made from just one baby photo.",
+    prompt: "Create an adorable, ultra-photorealistic smartphone wallpaper using the uploaded baby's photo as the facial reference.\n\nBaby's name: PURU\nBirth date: 2026.01.23\n\nPreserve the baby's exact facial identity, natural eye shape, chubby cheeks, tiny nose, lips, and authentic baby proportions. Do not change the baby's identity or exaggerate the eyes.\n\nCreate a charming miniature chicken farm concept featuring an open six-egg carton made of natural beige recycled paper pulp.\n\nInside the carton, place six adorable miniature versions of the same baby, arranged neatly in two rows of three.\n\nEach baby wears a fluffy pastel-yellow baby chick costume with a tiny orange beak on the hood, soft fuzzy wings, and a round, cozy silhouette. Their actual human faces must remain clearly visible.\n\nGive each baby a different adorable expression and pose:\n1. Smiling brightly.\n2. Sleeping peacefully.\n3. Pouting with chubby cheeks.\n4. Winking playfully.\n5. Raising tiny wings.\n6. Looking curiously at the camera.\n\nAdd small cracked white eggshells, delicate yellow feathers, tiny white daisies, and a few pieces of natural straw around the carton.\n\nDesign the inside of the egg carton lid like an adorable vintage farm product package.\n\nDisplay the following text clearly and accurately:\n\n\"PURU FARM\"\n\n\"푸루특란 6구\"\n\n\"PROD. 2026.01.23\"\n\n\"취급주의 : 뽀뽀과다 유발\"\n\nUse charming vintage typography, warm brown lettering, and small hand-drawn chick illustrations.\n\nThe background should be soft butter yellow and warm ivory, with gentle natural morning sunlight, realistic shadows, and cozy pastel tones.\n\nUse a slightly elevated front-facing camera angle so all six babies and the packaging are clearly visible.\n\nKeep the entire carton centered in the lower-middle portion of the composition. Leave approximately 25% of the upper background clean and uncluttered for the smartphone lock-screen clock.\n\nVertical 9:16 composition, high resolution, realistic photography, premium commercial product photography, soft cinematic lighting, highly detailed fluffy fabric textures.\n\nExactly six babies. No extra babies, no distorted faces, no extra limbs, no cartoon style, no plastic doll appearance, no watermark, and no additional text."
+  },
+  {
     id: "scarf",
     date: "2026-12-15",
     title: "남대문시장 스카프 가게 사장님 아기 배경화면 🧣",
