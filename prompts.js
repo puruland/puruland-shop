@@ -1,7 +1,20 @@
 // 프롬프트 나눔 — 각 글은 링크로만 열려요: https://puruland.github.io/puruland-shop/#p=아이디
 // 게시판 목록(나만 보는 주소): https://puruland.github.io/puruland-shop/#prompts
 // 새 글은 맨 위에 추가하면 목록에서도 맨 위에 보여요
+// (선택) steps: 사용법 단계 직접 지정, note: 안내 문구 직접 지정, handle: 맨 아래 인스타 계정
 window.PROMPTS = [
+  {
+    id: "santa",
+    date: "2026-12-20",
+    title: "우리 아기 산타 만들기 🎅🏻",
+    titleEn: "Turn Your Baby into Santa 🎅🏻",
+    desc: "푸루 산타 영상에 우리 아기 얼굴을 쏙 넣어 크리스마스 영상을 만들어요.",
+    descEn: "Swap your baby's face into Puru's Santa video for a sweet Christmas clip.",
+    handle: "puruland_",
+    steps: [{"ko": "① 푸루 산타 영상을 <b>소리와 함께</b> 화면 녹화해주세요.", "en": "Screen-record Puru's Santa video <b>with sound</b>."}, {"ko": "② 힉스필드 Genjutsu에 접속해주세요. <a href=\"https://higgsfield.ai/genjutsu\" target=\"_blank\" rel=\"noopener\">higgsfield.ai/genjutsu</a>", "en": "Open Higgsfield Genjutsu."}, {"ko": "③ <b>Objects Swap</b>을 선택해주세요.", "en": "Select <b>Objects Swap</b>."}, {"ko": "④ 녹화한 영상과 우리 아기 정면 사진을 넣어주세요.", "en": "Upload the recorded video and a front-facing photo of your baby."}, {"ko": "⑤ <b>Generate</b>를 누르면 완성! ❤️", "en": "Tap <b>Generate</b> and you're done! ❤️"}],
+    note: {"ko": "🎄 개인 소장용으로 즐겨주세요.<br>공유 시 <a href=\"https://www.instagram.com/puruland_/\" target=\"_blank\" rel=\"noopener\">@puruland_</a> 푸루랜드 태그 부탁드려요🎄", "en": "🎄 Please enjoy it for personal use.<br>If you share it, please tag <a href=\"https://www.instagram.com/puruland_/\" target=\"_blank\" rel=\"noopener\">@puruland_</a> 🎄"},
+    prompt: "Replace only the baby's face in the original video with the face from the uploaded reference photo.\n\nPreserve the baby's unique facial features, natural eye shape, adorable cheeks and authentic appearance.\n\nKeep the original Santa outfit, background, movements, expressions, lip-sync and audio unchanged.\n\nMake the face replacement seamless, photorealistic and naturally adorable. Maintain the same facial identity throughout the entire video."
+  },
   {
     id: "chick",
     date: "2026-12-16",
