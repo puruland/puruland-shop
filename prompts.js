@@ -2,10 +2,12 @@
 // 게시판 목록(나만 보는 주소): https://puruland.github.io/puruland-shop/#prompts
 // 새 글은 맨 위에 추가하면 목록에서도 맨 위에 보여요
 // (선택) steps: 사용법 단계 직접 지정, note: 안내 문구 직접 지정, handle: 맨 아래 인스타 계정
+// (선택) info: 사용법 위에 들어가는 그림 설명(HTML, .fs/.fa/.fw 사용)
 // (선택) prompts: [{label, labelEn, btn, text}, ...] 로 쓰면 프롬프트를 여러 개(복사 버튼 따로) 보여줘요
 window.PROMPTS = [
   {
     id: "tree",
+    info: "<div class=\"ft\">한눈에 보는 <b>3단계</b> 🎄</div><div class=\"fs\"><div class=\"fi\"><img src=\"img/tree-step1.svg\" alt=\"\"></div><div class=\"fx\"><i>1</i><b>아기 전신 사진 준비</b><span>정면, 손발까지 다 보이는 사진이면 좋아요</span></div></div><div class=\"fa\">챗GPT에 <b>사진 + 프롬프트 1</b> 넣기</div><div class=\"fs\"><div class=\"fi\"><img src=\"img/tree-a4.svg\" alt=\"\"></div><div class=\"fx\"><i>2</i><b>아기 10명 트리 사진 완성</b><span>먼저 멈춰 있는 사진이 나와요</span></div></div><div class=\"fa\"><b>같은 채팅방</b>에 <b>프롬프트 2</b> 넣기</div><div class=\"fs\"><div class=\"fi fani\"><img src=\"img/tree-a1.svg\" alt=\"\"><img src=\"img/tree-a2.svg\" alt=\"\"><img src=\"img/tree-a3.svg\" alt=\"\"><img src=\"img/tree-a4.svg\" alt=\"\"><img src=\"img/tree-a5.svg\" alt=\"\"></div><div class=\"fx\"><i>3</i><b>춤추는 GIF 완성! 🎉</b><span>한 명씩 나타나서 다 같이 엉덩이춤을 춰요</span></div></div><div class=\"fw\">⚠️ 챗GPT 무료 <s>Instant</s> 는 퀄리티가 아쉬워요<br>최소 <b>SOL - Medium</b> 이상으로! 사양이 높을수록 더 고퀄 ✨</div>",
     date: "2026-12-22",
     title: "우리 아기 10명이 춤추는 크리스마스 트리 🎄",
     titleEn: "A Dancing Christmas Tree Made of 10 Tiny Babies 🎄",
