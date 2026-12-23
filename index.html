@@ -203,7 +203,7 @@ body.pmode .ad,body.pmode .contact,body.pmode .disc,body.pmode .end{display:none
 </template>
 <script src="products.js?v=20261206f"></script>
 <script src="brands.js?v=20261204l"></script>
-<script src="prompts.js?v=20261220a"></script>
+<script src="prompts.js?v=20261223b"></script>
 <script>
 (function(){
   var P = (window.PRODUCTS || []).slice();
@@ -327,6 +327,15 @@ body.pmode .ad,body.pmode .contact,body.pmode .disc,body.pmode .end{display:none
   function showPrompt(id){
     var q = (window.PROMPTS || []).filter(function(x){ return x.id === id; })[0];
     document.body.classList.add('pmode');
+    if (!q && !window.PROMPTS_FRESH){ // 저장된 옛 파일이면 최신 목록을 한 번 다시 불러와요
+      window.PROMPTS_FRESH = true;
+      var sc = document.createElement('script');
+      sc.src = 'prompts.js?t=' + Date.now();
+      sc.onload = sc.onerror = function(){ if (location.hash.indexOf('#p=') === 0) showPrompt(id); };
+      document.head.appendChild(sc);
+      view.innerHTML = '<div class="pv"><div class="pd">불러오는 중이에요… <span class="en">Loading…</span></div></div>'; home.hidden = true; view.hidden = false;
+      return;
+    }
     if (!q){ view.innerHTML = '<div class="pv"><div class="pt">앗, 없는 프롬프트예요 🥲<span class="en">Oops, this prompt doesn\'t exist.</span></div><div class="pd">링크를 다시 확인해 주세요. <span class="en">Please check the link again.</span></div></div>'; }
     else {
       view.innerHTML = '<div class="pv"><div class="pt">' + esc(q.title) + (q.titleEn ? '<span class="en">' + esc(q.titleEn) + '</span>' : '') + '</div>' + (q.desc ? '<div class="pd">' + esc(q.desc) + (q.descEn ? '<span class="en">' + esc(q.descEn) + '</span>' : '') + '</div>' : '') +
