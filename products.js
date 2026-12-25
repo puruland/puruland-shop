@@ -363,10 +363,13 @@ window.PRODUCTS = [
     partner: "brand",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "아기 미끄럼틀",
+    name: "디자인스킨 플레이 테이블 소파 유아 미끄럼틀",
     mom: "대근육 발달에 좋아요! 새 제품보다 당근으로 사는 걸 추천해요 🥕",
-    sale: "구경하러 가기 ›",
+    tag: "33%",
+    sale: "189,000원",
+    price: "285,000원",
     link: "https://smartstore.naver.com/designskin/products/4789177992",
+    img: "img/dec-slide.jpg",
     emoji: "🛝"
   },
   {
@@ -450,7 +453,8 @@ window.PRODUCTS = [
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
     name: "LEXON 미나 LED 버섯램프 무드등",
     mom: "밤중 수유할 때 은은하게 켜두기 딱 좋은 버섯 무드등이에요",
-    sale: "구경하러 가기 ›",
+    tag: "15%",
+    sale: "42,500원~",
     link: "https://ozip.me/bF59Ynk?af",
     img: "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/deals/173071047980146328.png?w=1200",
     emoji: "🕯️"
