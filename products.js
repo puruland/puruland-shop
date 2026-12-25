@@ -313,6 +313,117 @@ window.PRODUCTS = [
     emoji: "🧻"
   },
   {
+    id: "dec-1",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "8구 반찬통",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jL5VLQTRca",
+    emoji: "🍱"
+  },
+  {
+    id: "dec-2",
+    type: "추천템",
+    partner: "slit",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "후드티 1",
+    sale: "구경하러 가기 ›",
+    link: "https://slit.to/s/afaa71",
+    emoji: "🧥"
+  },
+  {
+    id: "dec-3",
+    type: "추천템",
+    partner: "slit",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "후드티 2",
+    sale: "구경하러 가기 ›",
+    link: "https://slit.to/s/55a678",
+    emoji: "🧥"
+  },
+  {
+    id: "dec-4",
+    type: "추천템",
+    partner: "brand",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "아기 미끄럼틀",
+    mom: "대근육 발달에 좋아요! 새 제품보다 당근으로 사는 걸 추천해요 🥕",
+    sale: "구경하러 가기 ›",
+    link: "https://smartstore.naver.com/designskin/products/4789177992",
+    emoji: "🛝"
+  },
+  {
+    id: "dec-5",
+    type: "추천템",
+    partner: "ohou",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "스위치커버",
+    sale: "구경하러 가기 ›",
+    link: "https://ozip.me/kqUM8gr?af",
+    emoji: "💡"
+  },
+  {
+    id: "dec-6",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "베베드피노",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jL6zWiUJm8",
+    emoji: "👶"
+  },
+  {
+    id: "dec-7",
+    type: "추천템",
+    partner: "naver",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "바이오던스",
+    sale: "구경하러 가기 ›",
+    link: "https://naver.me/x52sPZz2",
+    emoji: "✨"
+  },
+  {
+    id: "dec-8",
+    type: "추천템",
+    partner: "29cm",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "애착인형",
+    sale: "구경하러 가기 ›",
+    link: "https://curator.29cm.co.kr/short-link/goods/trooxnij",
+    emoji: "🧸"
+  },
+  {
+    id: "dec-9",
+    type: "추천템",
+    partner: "ohou",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "하트 벽선반",
+    sale: "구경하러 가기 ›",
+    link: "https://ozip.me/9xHsnVf?af",
+    emoji: "🤍"
+  },
+  {
+    id: "dec-10",
+    type: "추천템",
+    partner: "ohou",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "무드등",
+    sale: "구경하러 가기 ›",
+    link: "https://ozip.me/bF59Ynk?af",
+    emoji: "🕯️"
+  },
+  {
     id: "winter-collection",
     type: "추천템",
     partner: "coupang",
