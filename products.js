@@ -379,9 +379,10 @@ window.PRODUCTS = [
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
     name: "TODAY SWITCH COVER 2구 스위치 커버",
-    mom: "아기방 스위치만 바꿔도 인테리어 감도가 확 올라가요",
+    mom: "아기방 스위치만 바꿔도 인테리어 감도가 확 올라가요 (쿠폰 쓰면 31,200원!)",
     tag: "9%",
-    sale: "43,000원",
+    sale: "39,000원",
+    price: "43,000원",
     link: "https://ozip.me/kqUM8gr?af",
     img: "https://prs.ohousecdn.com/apne2/any/uploads/productions/images/v1-539952693022848.png?w=1200",
     emoji: "💡"
