@@ -439,9 +439,10 @@ window.PRODUCTS = [
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
     name: "메르헨 삼둥이 하트 벽선반",
-    mom: "하트 세 개가 나란히, 아기방 벽 꾸미기 끝판왕이에요",
+    mom: "하트 세 개가 나란히, 아기방 벽 꾸미기 끝판왕이에요 (쿠폰 쓰면 23,400원!)",
     tag: "27%",
-    sale: "36,000원",
+    sale: "26,000원",
+    price: "36,000원",
     link: "https://ozip.me/9xHsnVf?af",
     img: "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-567232911335424.png?w=1200",
     emoji: "🤍"
