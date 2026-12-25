@@ -318,9 +318,13 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "8구 반찬통",
-    sale: "구경하러 가기 ›",
+    name: "엠토이 냉장고 정리 밀폐용기 8칸 2개",
+    mom: "이유식 소분부터 반찬까지 칸칸이 쏙, 냉장고가 갑자기 정리돼 보여요",
+    tag: "68%",
+    sale: "9,430원",
+    price: "29,800원",
     link: "https://link.coupang.com/a/jL5VLQTRca",
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/089b/8c4b2e8f02f7add04cdc4c2de41f0256ed77ca94e4e24d4faeb66deb9e09.png",
     emoji: "🍱"
   },
   {
@@ -329,9 +333,13 @@ window.PRODUCTS = [
     partner: "slit",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "후드티 1",
-    sale: "구경하러 가기 ›",
+    name: "멀티 미니 스티커 후드티 (일반/기모)",
+    mom: "미니 스티커 패턴이 포인트라 한 장만 입혀도 사진이 살아나요",
+    tag: "10%",
+    sale: "57,600원",
+    price: "64,000원",
     link: "https://slit.to/s/afaa71",
+    img: "https://cdn-optimized.imweb.me/upload/S20260901ad16da0045f21/76cbd0f7d06fa.jpg?w=750",
     emoji: "🧥"
   },
   {
@@ -340,9 +348,13 @@ window.PRODUCTS = [
     partner: "slit",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "후드티 2",
-    sale: "구경하러 가기 ›",
+    name: "플라워 고양이 후드집업",
+    mom: "꽃 고양이가 너무 사랑스러워서 외출할 때마다 칭찬받는 집업이에요",
+    tag: "10%",
+    sale: "63,000원",
+    price: "70,000원",
     link: "https://slit.to/s/55a678",
+    img: "https://cdn-optimized.imweb.me/upload/S20260901ad16da0045f21/0b7b04f0f9ca2.jpg?w=750",
     emoji: "🧥"
   },
   {
@@ -363,9 +375,12 @@ window.PRODUCTS = [
     partner: "ohou",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "스위치커버",
-    sale: "구경하러 가기 ›",
+    name: "TODAY SWITCH COVER 2구 스위치 커버",
+    mom: "아기방 스위치만 바꿔도 인테리어 감도가 확 올라가요",
+    tag: "9%",
+    sale: "43,000원",
     link: "https://ozip.me/kqUM8gr?af",
+    img: "https://prs.ohousecdn.com/apne2/any/uploads/productions/images/v1-539952693022848.png?w=1200",
     emoji: "💡"
   },
   {
@@ -374,9 +389,13 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "베베드피노",
-    sale: "구경하러 가기 ›",
+    name: "베베드피노 버니 바라클라바",
+    mom: "귀까지 폭 감싸는 토끼 바라클라바라 칼바람 부는 날 외출 필수예요",
+    tag: "5%",
+    sale: "54,300원",
+    price: "57,200원",
     link: "https://link.coupang.com/a/jL6zWiUJm8",
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3b79/3e27c6276b69c9de234dc75855c15a3556841ee6cf209bdfc6bef45cef43.jpg",
     emoji: "👶"
   },
   {
@@ -385,9 +404,13 @@ window.PRODUCTS = [
     partner: "naver",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "바이오던스",
-    sale: "구경하러 가기 ›",
+    name: "바이오던스 바이오 콜라겐 리얼 딥 마스크 8매",
+    mom: "육퇴 후 엄마를 위한 한 장! 자고 일어나면 피부가 쫀쫀해요",
+    tag: "29%",
+    sale: "30,900원",
+    price: "44,100원",
     link: "https://naver.me/x52sPZz2",
+    img: "https://shop-phinf.pstatic.net/20260416_67/1776305460663Drnaf_PNG/111121138692913205_28707849.png?type=o1000",
     emoji: "✨"
   },
   {
@@ -396,9 +419,13 @@ window.PRODUCTS = [
     partner: "29cm",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "애착인형",
-    sale: "구경하러 가기 ›",
+    name: "메일레그 신생아 애착인형 Rabbit size 3",
+    mom: "북유럽 감성 토끼 애착인형이라 아기 사진에 같이 찍으면 그림이 돼요",
+    tag: "16%",
+    sale: "63,120원",
+    price: "75,000원",
     link: "https://curator.29cm.co.kr/short-link/goods/trooxnij",
+    img: "https://img.29cm.co.kr/next-product/2022/06/30/4d42c4171bbd42d1af28a1ef84bc8c71_20220630162404.jpg?width=1200&format=webp",
     emoji: "🧸"
   },
   {
@@ -407,9 +434,12 @@ window.PRODUCTS = [
     partner: "ohou",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "하트 벽선반",
-    sale: "구경하러 가기 ›",
+    name: "메르헨 삼둥이 하트 벽선반",
+    mom: "하트 세 개가 나란히, 아기방 벽 꾸미기 끝판왕이에요",
+    tag: "27%",
+    sale: "36,000원",
     link: "https://ozip.me/9xHsnVf?af",
+    img: "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-567232911335424.png?w=1200",
     emoji: "🤍"
   },
   {
@@ -418,9 +448,11 @@ window.PRODUCTS = [
     partner: "ohou",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "무드등",
+    name: "LEXON 미나 LED 버섯램프 무드등",
+    mom: "밤중 수유할 때 은은하게 켜두기 딱 좋은 버섯 무드등이에요",
     sale: "구경하러 가기 ›",
     link: "https://ozip.me/bF59Ynk?af",
+    img: "https://image.ohousecdn.com/i/bucketplace-v2-development/uploads/deals/173071047980146328.png?w=1200",
     emoji: "🕯️"
   },
   {
