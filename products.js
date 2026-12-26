@@ -313,6 +313,17 @@ window.PRODUCTS = [
     emoji: "🧻"
   },
   {
+    id: "dec-11",
+    type: "추천템",
+    partner: "coupang",
+    category: "일상템",
+    sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
+    name: "12월 핫템 NEW",
+    sale: "구경하러 가기 ›",
+    link: "https://link.coupang.com/a/jNlP1KUxtA",
+    emoji: "🎁"
+  },
+  {
     id: "dec-1",
     type: "추천템",
     partner: "coupang",
