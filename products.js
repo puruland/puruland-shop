@@ -318,10 +318,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "12월 핫템 NEW",
-    sale: "구경하러 가기 ›",
+    name: "곰돌이 귀달이 털모자 + 투명 가리개 일체형",
+    mom: "귀·목·얼굴까지 한 번에 막아줘서 칼바람 부는 날 유모차 산책 필수템이에요",
+    tag: "31%",
+    sale: "12,930원",
+    price: "18,800원",
     link: "https://link.coupang.com/a/jNlP1KUxtA",
-    emoji: "🎁"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d647/17fa8853e533857b387198d1adeeb6d6f521c483c68ba359acfce537c0d3.png",
+    emoji: "🐻"
   },
   {
     id: "dec-1",
