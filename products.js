@@ -318,14 +318,14 @@ window.PRODUCTS = [
     partner: "coupang",
     category: "일상템",
     sub: "맥시멀리스트 MD 육아맘이 고른 12월 핫템",
-    name: "베베드피노 버니 바라클라바",
-    mom: "귀까지 폭 감싸는 토끼 바라클라바라 칼바람 부는 날 외출 필수예요",
-    tag: "5%",
-    sale: "54,300원",
-    price: "57,200원",
+    name: "곰돌이 귀달이 털모자 + 투명 가리개 일체형",
+    mom: "귀·목·얼굴까지 한 번에 막아줘서 칼바람 부는 날 유모차 산책 필수템이에요",
+    tag: "30%",
+    sale: "13,000원",
+    price: "18,800원",
     link: "https://link.coupang.com/a/jNlP1KUxtA",
-    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3b79/3e27c6276b69c9de234dc75855c15a3556841ee6cf209bdfc6bef45cef43.jpg",
-    emoji: "👶"
+    img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d647/17fa8853e533857b387198d1adeeb6d6f521c483c68ba359acfce537c0d3.png",
+    emoji: "🐻"
   },
   {
     id: "dec-1",
