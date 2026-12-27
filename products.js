@@ -323,7 +323,7 @@ window.PRODUCTS = [
     tag: "30%",
     sale: "13,000원",
     price: "18,800원",
-    link: "https://link.coupang.com/a/jNlP1KUxtA",
+    link: "https://link.coupang.com/a/jO45gYArdY",
     img: "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d647/17fa8853e533857b387198d1adeeb6d6f521c483c68ba359acfce537c0d3.png",
     emoji: "🐻"
   },
